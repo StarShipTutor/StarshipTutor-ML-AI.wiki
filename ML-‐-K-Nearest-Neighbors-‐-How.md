@@ -1,9 +1,3 @@
-
----
-
-## **2. K-Nearest Neighbors - How**
-
-```markdown
 # ML ‐ K Nearest Neighbors ‐ How
 
 Parent Page - [ML ‐ K Nearest Neighbors](ML-%E2%80%90-K-Nearest-Neighbors)
@@ -29,6 +23,7 @@ X, y = make_classification(n_samples=100, n_features=20, random_state=42)
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=42)
 
 # Train model
+model = KNeighborsClassifier(n_neighbors=5)
 model.fit(X_train, y_train)
 
 # Predict
