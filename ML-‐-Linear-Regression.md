@@ -44,6 +44,7 @@ Machine Learning in Python: Building a Linear Regression Model - [Video](https:/
 Linear Regression Summary in R - [Video](https://www.youtube.com/watch?v=7WPfuHLCn_k)
 
 Linear Regression Plots in R - [Video](https://www.youtube.com/watch?v=rfH7pCFvFT0&t=3s)
+
 ---
 
 ## Python Package
