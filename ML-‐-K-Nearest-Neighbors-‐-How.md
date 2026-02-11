@@ -1,7 +1,7 @@
 
 ---
 
-## **K-Nearest Neighbors - How**
+## **2. K-Nearest Neighbors - How**
 
 ```markdown
 # ML ‐ K Nearest Neighbors ‐ How
