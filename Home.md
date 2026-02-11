@@ -9,9 +9,7 @@ The goal is not just to complete models, but to document:
 - How they are evaluated
 - How they fit into an AI-First workflow
 
-We begin with **Assignment 1**, which introduces eight classification models used in a controlled evaluation setting.
-
-Each model has its own wiki page covering:
+We will use specific ML models in Python each has its own wiki page covering:
 
 - Description
 - Python packages
@@ -21,16 +19,14 @@ Each model has its own wiki page covering:
 
 ---
 
-## Current Modules
+## ML Modules
 
-### Assignment 1
-- Logistic Regression
-- K-Nearest Neighbors
-- Support Vector Machine
-- Multi-Layer Perceptron
-- Decision Tree
-- Random Forest
-- XGBoost
-- Gaussian Naive Bayes
 
-More assignments will extend this structure.
+- Logistic Regression - [Page]()
+- K-Nearest Neighbors - [Page]()
+- Support Vector Machine - [Page]()
+- Multi-Layer Perceptron - [Page]()
+- Decision Tree - [Page]()
+- Random Forest - [Page]()
+- XGBoost - [Page]()
+- Gaussian Naive Bayes - [Page]()
