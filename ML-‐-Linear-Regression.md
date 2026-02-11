@@ -45,7 +45,7 @@ Optional (if statistical output required):
 
 ---
 
-## Basic Assignment Workflow
+## Basic Workflow
 
 ### 1. Instantiate
 
