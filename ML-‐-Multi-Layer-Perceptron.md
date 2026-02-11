@@ -10,6 +10,7 @@ Multi Layer Perceptrons (MLP) are neural network models capable of learning non-
 
 ---
 
+- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
 - What ( Intro Videos ) - [Page](ML-%E2%80%90-Multi-Layer-Perceptron-%E2%80%90-What)
 - Why ( Theory ) - [Page](ML-%E2%80%90-Multi-Layer-Perceptron-%E2%80%90-Why)
 - How ( Python Examples ) - [Page](ML-%E2%80%90-Multi-Layer-Perceptron-%E2%80%90-How)
