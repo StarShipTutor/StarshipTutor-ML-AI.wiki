@@ -10,6 +10,7 @@ Gaussian Naive Bayes is a probabilistic classifier based on Bayes’ theorem wit
 
 ---
 
+- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
 - What ( Intro Videos ) - [Page](ML-%E2%80%90-Gaussian-Naive-Bayes-%E2%80%90-What)
 - Why ( Theory ) - [Page](ML-%E2%80%90-Gaussian-Naive-Bayes-%E2%80%90-Why)
 - How ( Python Examples ) - [Page](ML-%E2%80%90-Gaussian-Naive-Bayes-%E2%80%90-How)
