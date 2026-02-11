@@ -10,7 +10,7 @@ Random Forest builds multiple decision trees and aggregates their results to imp
 
 ---
 
-- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
+- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html)
 - What ( Intro Videos ) - [Page](ML-%E2%80%90-Random-Forest-%E2%80%90-What)
 - Why ( Theory ) - [Page](ML-%E2%80%90-Random-Forest-%E2%80%90-Why)
 - How ( Python Examples ) - [Page](ML-%E2%80%90-Random-Forest-%E2%80%90-How)
