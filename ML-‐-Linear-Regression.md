@@ -7,11 +7,8 @@
 
 ---
 
-- Why ( Theory ) - [Page](ML-%E2%80%90-Linear-Regression-%E2%80%90-Why)
-
-
 - What ( Intro Videos ) - [Page]([[ML ‐ Linear Regression ‐ What]])
-- Why ( Theory ) - [Page]()
+- Why ( Theory ) - [Page](ML-%E2%80%90-Linear-Regression-%E2%80%90-Why)
 - How ( Python Examples ) - [Page]()
 - AI First ( Prompt & Skills ) - [Page]()
 
