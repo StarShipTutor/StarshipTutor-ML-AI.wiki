@@ -6,11 +6,11 @@
 ...
 
 ---
-
-- What ( Intro Videos ) - [Page]([[ML ‐ Linear Regression ‐ What]])
+- What ( Intro Videos ) - [Page](ML-%E2%80%90-Linear-Regression-%E2%80%90-What)
 - Why ( Theory ) - [Page](ML-%E2%80%90-Linear-Regression-%E2%80%90-Why)
-- How ( Python Examples ) - [Page]()
-- AI First ( Prompt & Skills ) - [Page]()
+- How ( Python Examples ) - [Page](ML-%E2%80%90-Linear-Regression-%E2%80%90-How)
+- AI First ( Prompt & Skills ) - [Page](ML-%E2%80%90-Linear-Regression-%E2%80%90-AI-First)
+
 
 ## What It Is Used For
 
