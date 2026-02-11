@@ -8,50 +8,54 @@ Linear Regression
 
 ---
 
-## Description
+## What It Is Used For
 
-Linear Regression is a supervised learning algorithm used for predicting continuous numerical outcomes.
+Linear Regression is used to predict a **continuous numerical value**.
 
-It models the relationship between input features and a target variable by fitting a linear equation to observed data. The core assumption is that the target can be approximated as a weighted sum of the input variables.
+Common assignment use cases:
 
-It is commonly used for forecasting, trend analysis, and baseline regression modeling.
+- Predicting prices
+- Predicting scores
+- Forecasting quantities
+- Modeling relationships between numeric variables
+
+It is often used as a **baseline regression model** before trying more complex methods.
 
 ---
 
-## Python Packages
+## When to Use It
+
+Use Linear Regression when:
+
+- The target variable is numeric
+- You want a simple, interpretable model
+- You need a baseline comparison
+- The relationship appears roughly linear
+
+Avoid it when:
+
+- The target is categorical (use classification models)
+- The data is strongly non-linear without feature engineering
+
+---
+
+## Python Package
 
 Primary implementation:
 
-- scikit-learn: `sklearn.linear_model.LinearRegression`
+- `sklearn.linear_model.LinearRegression`
 
-Alternative statistical implementation:
+Optional (if statistical output required):
 
-- statsmodels: `statsmodels.api.OLS`
-
-Supporting packages:
-
-- numpy
-- pandas
+- `statsmodels.api.OLS`
 
 ---
 
-## Intro Videos
+## Basic Assignment Workflow
 
-1. StatQuest – Linear Regression Clearly Explained
-2. 3Blue1Brown – Linear Algebra and Least Squares
-3. Andrew Ng – Linear Regression (Machine Learning Course)
-
-(Select 1–3 concise introductory videos.)
-
----
-
-## Example Code
-
-### Typical Data Application
+### 1. Instantiate
 
 ```python
 from sklearn.linear_model import LinearRegression
 
 model = LinearRegression()
-model.fit(X_train, y_train)
-predictions = model.predict(X_test)
