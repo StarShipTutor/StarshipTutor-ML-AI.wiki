@@ -10,7 +10,7 @@ K Nearest Neighbors (KNN) classifies data points based on proximity to labeled n
 
 ---
 
-- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
+- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html)
 - What ( Intro Videos ) - [Page](ML-%E2%80%90-K-Nearest-Neighbors-%E2%80%90-What)
 - Why ( Theory ) - [Page](ML-%E2%80%90-K-Nearest-Neighbors-%E2%80%90-Why)
 - How ( Python Examples ) - [Page](ML-%E2%80%90-K-Nearest-Neighbors-%E2%80%90-How)
