@@ -2,6 +2,16 @@
 
 ---
 
+## Description - What It Is Used For
+...
+
+---
+
+- What ( Intro Videos ) - [Page]()
+- Why ( Theory ) - [Page]()
+- How ( Python Examples ) - [Page]()
+- AI First ( Prompt & Skills ) - [Page]()
+
 ## What It Is Used For
 
 Linear Regression is used to predict a **continuous numerical value**.
