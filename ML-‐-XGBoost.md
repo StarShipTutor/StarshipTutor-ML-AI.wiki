@@ -10,6 +10,7 @@ XGBoost is an optimized gradient boosting algorithm designed for high performanc
 
 ---
 
+- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
 - What ( Intro Videos ) - [Page](ML-%E2%80%90-XGBoost-%E2%80%90-What)
 - Why ( Theory ) - [Page](ML-%E2%80%90-XGBoost-%E2%80%90-Why)
 - How ( Python Examples ) - [Page](ML-%E2%80%90-XGBoost-%E2%80%90-How)
