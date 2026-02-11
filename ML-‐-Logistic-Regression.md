@@ -1,5 +1,7 @@
 # Model Name - Logistic Regression
 
+Parent Page - [Home](Home)
+
 ## Description - What It Is Used For
 
 Logistic Regression is used to model the probability of a binary outcome. In assignments, it is commonly used for classification problems where the target variable has two classes. It serves as a reliable baseline classifier before moving to more complex models.
