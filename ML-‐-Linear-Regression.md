@@ -1,23 +1,20 @@
-# Linear Regression 
+# Linear Regression
 
 ---
 
 ## Model Name
 
-[Full name of the model]
+Linear Regression
 
 ---
 
 ## Description
 
-Brief 2–4 sentence description of:
+Linear Regression is a supervised learning algorithm used for predicting continuous numerical outcomes.
 
-- What type of model this is
-- What problem it solves
-- Core idea behind it
-- Typical use case
+It models the relationship between input features and a target variable by fitting a linear equation to observed data. The core assumption is that the target can be approximated as a weighted sum of the input variables.
 
-(Keep this high-level and student-friendly.)
+It is commonly used for forecasting, trend analysis, and baseline regression modeling.
 
 ---
 
@@ -25,23 +22,26 @@ Brief 2–4 sentence description of:
 
 Primary implementation:
 
-- scikit-learn: `sklearn.[module].[ClassName]`
+- scikit-learn: `sklearn.linear_model.LinearRegression`
 
-Optional / related:
+Alternative statistical implementation:
+
+- statsmodels: `statsmodels.api.OLS`
+
+Supporting packages:
 
 - numpy
 - pandas
-- xgboost (if applicable)
 
 ---
 
 ## Intro Videos
 
-1. [Video Title – Channel Name]
-2. [Video Title – Channel Name]
-3. [Video Title – Channel Name]
+1. StatQuest – Linear Regression Clearly Explained
+2. 3Blue1Brown – Linear Algebra and Least Squares
+3. Andrew Ng – Linear Regression (Machine Learning Course)
 
-(1–3 high-quality introductions only.)
+(Select 1–3 concise introductory videos.)
 
 ---
 
@@ -49,10 +49,9 @@ Optional / related:
 
 ### Typical Data Application
 
-Small, clean example showing basic usage:
-
 ```python
-# minimal example
-model = ModelClass()
+from sklearn.linear_model import LinearRegression
+
+model = LinearRegression()
 model.fit(X_train, y_train)
 predictions = model.predict(X_test)
