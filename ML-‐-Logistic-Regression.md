@@ -10,6 +10,7 @@ Logistic Regression models the probability of a binary outcome. It is a foundati
 
 ---
 
+- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
 - What ( Intro Videos ) - [Page](ML-%E2%80%90-Logistic-Regression-%E2%80%90-What)
 - Why ( Theory ) - [Page](ML-%E2%80%90-Logistic-Regression-%E2%80%90-Why)
 - How ( Python Examples ) - [Page](ML-%E2%80%90-Logistic-Regression-%E2%80%90-How)
