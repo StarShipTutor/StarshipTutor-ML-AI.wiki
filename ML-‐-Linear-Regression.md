@@ -1,10 +1,4 @@
-# Linear Regression
-
----
-
-## Model Name
-
-Linear Regression
+# Model Name - Linear Regression
 
 ---
 
