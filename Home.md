@@ -21,7 +21,7 @@ We will use specific ML models in Python each has its own wiki page covering:
 
 ## ML Models
 
-- Linear Regression - [Page]()
+- Linear Regression - [Page](ML-%E2%80%90-Linear-Regression)
 - Logistic Regression - [Page]()
 - K-Nearest Neighbors - [Page]()
 - Support Vector Machine - [Page]()
