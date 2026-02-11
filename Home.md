@@ -19,8 +19,7 @@ We will use specific ML models in Python each has its own wiki page covering:
 
 ---
 
-## ML Modules
-
+## ML Models
 
 - Linear Regression - [Page]()
 - Logistic Regression - [Page]()
