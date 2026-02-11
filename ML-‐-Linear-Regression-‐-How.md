@@ -8,18 +8,16 @@ Linear Regression is implemented in `sklearn.linear_model.LinearRegression`. It 
 
 ---
 
-## Setup
+## Example
 
 ```python
 from sklearn.linear_model import LinearRegression
 
-model = LinearRegression()
-
-
-from sklearn.linear_model import LinearRegression
 from sklearn.datasets import make_regression
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_squared_error, r2_score
+
+model = LinearRegression()
 
 # Generate sample data
 X, y = make_regression(n_samples=100, n_features=10, noise=10, random_state=42)
