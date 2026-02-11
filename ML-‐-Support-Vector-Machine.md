@@ -10,6 +10,7 @@ Support Vector Machines (SVM) create optimal separating hyperplanes between clas
 
 ---
 
+- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
 - What ( Intro Videos ) - [Page](ML-%E2%80%90-Support-Vector-Machine-%E2%80%90-What)
 - Why ( Theory ) - [Page](ML-%E2%80%90-Support-Vector-Machine-%E2%80%90-Why)
 - How ( Python Examples ) - [Page](ML-%E2%80%90-Support-Vector-Machine-%E2%80%90-How)
