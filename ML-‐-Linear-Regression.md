@@ -10,6 +10,7 @@ Linear Regression is the simplest way to model a relationship between features a
 
 ---
 
+- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html)
 - What ( Intro Videos ) - [Page](ML-%E2%80%90-Linear-Regression-%E2%80%90-What)
 - Why ( Theory ) - [Page](ML-%E2%80%90-Linear-Regression-%E2%80%90-Why)
 - How ( Python Examples ) - [Page](ML-%E2%80%90-Linear-Regression-%E2%80%90-How)
