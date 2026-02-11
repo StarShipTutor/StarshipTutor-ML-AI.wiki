@@ -1,7 +1,8 @@
 
 ## What It Is Used For
 
-Parent Page - [Home]()
+Parent Page - [ML ‐ Linear Regression ](ML-%E2%80%90-Linear-Regression)
+
 
 Linear Regression is used to predict a **continuous numerical value**.
 
