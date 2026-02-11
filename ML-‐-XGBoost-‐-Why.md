@@ -1,4 +1,4 @@
-ML ‐ XGBoost ‐ Why
+# ML ‐ XGBoost ‐ Why
 
 Parent Page - [ML ‐ XGBoost](ML-%E2%80%90-XGBoost)
 
@@ -12,11 +12,11 @@ In assignments, XGBoost is often one of the highest-performing models and is use
 
 Common assignment use cases:
 
-Fraud detection  
-Credit risk modeling  
-Customer churn prediction  
-Medical diagnosis classification  
-Structured tabular data problems  
+- Fraud detection
+- Credit risk modeling
+- Customer churn prediction
+- Medical diagnosis classification
+- Structured tabular data problems
 
 It is frequently used after simpler models (Logistic Regression, Decision Trees, Random Forest) have been tested and higher predictive performance is required.
 
@@ -26,15 +26,15 @@ It is frequently used after simpler models (Logistic Regression, Decision Trees,
 
 Use XGBoost when:
 
-The dataset is structured (tabular data)  
-You want high predictive performance  
-The relationship between features and target is complex or non-linear  
-You are optimizing for accuracy  
-You are comfortable tuning hyperparameters  
+- The dataset is structured (tabular data)
+- You want high predictive performance
+- The relationship between features and target is complex or non-linear
+- You are optimizing for accuracy
+- You are comfortable tuning hyperparameters
 
 Avoid it when:
 
-Interpretability is critical  
-The dataset is extremely small  
-You need a simple baseline model  
-You do not have time for tuning and validation  
+- Interpretability is critical
+- The dataset is extremely small
+- You need a simple baseline model
+- You do not have time for tuning and validation
