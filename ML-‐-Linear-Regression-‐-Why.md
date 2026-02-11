@@ -1,6 +1,8 @@
 
 ## What It Is Used For
 
+Parent Page - [Home]()
+
 Linear Regression is used to predict a **continuous numerical value**.
 
 Common assignment use cases:
