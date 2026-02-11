@@ -1,17 +1,16 @@
-# ML ‐ Logistic Regression
-
-Model Name - Logistic Regression
+# Model Name - Logistic Regression
 
 Parent Page - [Home](Home)
 
-Description - What It Is Used For
+---
 
-Logistic Regression is a practical baseline classifier used for binary classification. In assignments, it is often the first model students try when the target has two classes, because it is fast to run, easy to evaluate, and provides a solid reference point before moving to more complex models.
+## Description - What It Is Used For
 
-What ( Intro Videos ) - [Page](ML-%E2%80%90-Logistic-Regression-%E2%80%90-What)
+Logistic Regression models the probability of a binary outcome. It is a foundational classification model and serves as a strong, interpretable baseline before moving to more complex classifiers.
 
-Why ( Theory ) - [Page](ML-%E2%80%90-Logistic-Regression-%E2%80%90-Why)
+---
 
-How ( Python Examples ) - [Page](ML-%E2%80%90-Logistic-Regression-%E2%80%90-How)
-
-AI First ( Prompt & Skills ) - [Page](ML-%E2%80%90-Logistic-Regression-%E2%80%90-AI-First)
+- What ( Intro Videos ) - [Page](ML-%E2%80%90-Logistic-Regression-%E2%80%90-What)
+- Why ( Theory ) - [Page](ML-%E2%80%90-Logistic-Regression-%E2%80%90-Why)
+- How ( Python Examples ) - [Page](ML-%E2%80%90-Logistic-Regression-%E2%80%90-How)
+- AI First ( Prompt & Skills ) - [Page](ML-%E2%80%90-Logistic-Regression-%E2%80%90-AI-First)
