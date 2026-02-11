@@ -1,4 +1,4 @@
-Previous Page - [Home](Home)
+Parent Page - [Home](Home)
 
 # Model Name - Linear Regression
 
