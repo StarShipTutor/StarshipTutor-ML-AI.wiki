@@ -7,7 +7,7 @@
 
 ---
 
-- What ( Intro Videos ) - [Page]()
+- What ( Intro Videos ) - [Page](ML ‐ Linear Regression ‐ What)
 - Why ( Theory ) - [Page]()
 - How ( Python Examples ) - [Page]()
 - AI First ( Prompt & Skills ) - [Page]()
