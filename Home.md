@@ -16,6 +16,7 @@ Each model has its own wiki page structured for assignment use — not textbook 
 
 ## ML Models
 
+- Train Test Split - [Page](ML-%E2%80%90-Train-Test-Split)
 - Linear Regression - [Page](ML-%E2%80%90-Linear-Regression)
 - Logistic Regression - [Page](ML-%E2%80%90-Logistic-Regression)
 - K-Nearest Neighbors - [Page](ML-%E2%80%90-K-Nearest-Neighbors)
