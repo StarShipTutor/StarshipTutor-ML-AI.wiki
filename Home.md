@@ -2,31 +2,26 @@
 
 This repository captures AI-First Data Science through concrete coursework assignments.
 
-The goal is not just to complete models, but to document:
+The goal is practical:
 
-- How models work
-- How they are implemented in Python
-- How they are evaluated
-- How they fit into an AI-First workflow
+- Set up models correctly
+- Fit them properly
+- Generate predictions
+- Evaluate results clearly
+- Understand when and why to use each model
 
-We will use specific ML models in Python each has its own wiki page covering:
-
-- Description
-- Python packages
-- Introductory resources
-- Example implementations
-- AI-First approach (theory, prompts, skills)
+Each model has its own wiki page structured for assignment use — not textbook theory.
 
 ---
 
 ## ML Models
 
 - Linear Regression - [Page](ML-%E2%80%90-Linear-Regression)
-- Logistic Regression - [Page]()
-- K-Nearest Neighbors - [Page]()
-- Support Vector Machine - [Page]()
-- Multi-Layer Perceptron - [Page]()
-- Decision Tree - [Page]()
-- Random Forest - [Page]()
-- XGBoost - [Page]()
-- Gaussian Naive Bayes - [Page]()
+- Logistic Regression - [Page](ML-%E2%80%90-Logistic-Regression)
+- K-Nearest Neighbors - [Page](ML-%E2%80%90-K-Nearest-Neighbors)
+- Support Vector Machine - [Page](ML-%E2%80%90-Support-Vector-Machine)
+- Multi-Layer Perceptron - [Page](ML-%E2%80%90-Multi-Layer-Perceptron)
+- Decision Tree - [Page](ML-%E2%80%90-Decision-Tree)
+- Random Forest - [Page](ML-%E2%80%90-Random-Forest)
+- XGBoost - [Page](ML-%E2%80%90-XGBoost)
+- Gaussian Naive Bayes - [Page](ML-%E2%80%90-Gaussian-Naive-Bayes)
