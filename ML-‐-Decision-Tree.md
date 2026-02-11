@@ -10,7 +10,7 @@ Decision Trees split data based on feature thresholds to form hierarchical decis
 
 ---
 
-- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html)
+- Documentation - [Page](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html)
 - What ( Intro Videos ) - [Page](ML-%E2%80%90-Decision-Tree-%E2%80%90-What)
 - Why ( Theory ) - [Page](ML-%E2%80%90-Decision-Tree-%E2%80%90-Why)
 - How ( Python Examples ) - [Page](ML-%E2%80%90-Decision-Tree-%E2%80%90-How)
