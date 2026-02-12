@@ -1,6 +1,6 @@
 # ML ‐ Feature Scaling ‐ Why
 
-Parent Page - [ML ‐ Assignment 1 Guide](ML-%E2%80%90-Assignment-1-Guide)
+Parent Page - 
 
 ---
 
