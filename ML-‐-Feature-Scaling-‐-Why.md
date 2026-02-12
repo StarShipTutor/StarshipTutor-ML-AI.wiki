@@ -1,6 +1,6 @@
 # ML ‐ Feature Scaling ‐ Why
 
-Parent Page - 
+Parent Page - [ML ‐ Feature Scaling](ML-%E2%80%90-Feature-Scaling)
 
 ---
 
