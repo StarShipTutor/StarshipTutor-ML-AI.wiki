@@ -11,9 +11,8 @@ Parent Page - [ML ‐ Feature Scaling](ML-%E2%80%90-Feature-Scaling)
 - [Standardization Vs Normalization- Feature Scaling](https://www.youtube.com/watch?v=mnKm3YP56PY)
 
 **Feature Scaling in Machine Learning**
-- https://www.youtube.com/watch?v=FDCfw-YqWTE
-- Shows why scaling matters for different algorithms
-- 8 minutes
+- [Normalizing Inputs](https://www.youtube.com/watch?v=FDCfw-YqWTE)
+
 
 ---
 
