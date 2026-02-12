@@ -8,10 +8,7 @@ Parent Page - [ML ‐ Feature Scaling](ML-%E2%80%90-Feature-Scaling)
 
 ### Must Watch: Feature Scaling Explained
 
-**StatQuest: Standardization vs Normalization**
-- https://www.youtube.com/watch?v=mnKm3YP56PY
-- Clear explanation of StandardScaler and when to use it
-- 9 minutes
+- [Standardization Vs Normalization- Feature Scaling](https://www.youtube.com/watch?v=mnKm3YP56PY)
 
 **Feature Scaling in Machine Learning**
 - https://www.youtube.com/watch?v=FDCfw-YqWTE
